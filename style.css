@@ -1,0 +1,285 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+    padding-top:70px;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,0.7);
+    padding: 18px 30px;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-size:14px;
+    display:inline-block
+}
+
+nav a:hover{
+    color:orange;
+}
+
+/* HEADER */
+.hero{
+    text-align:center;
+}
+
+.logo{
+    width:300px;
+    height:auto;
+    margin-bottom:15px;
+}
+
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+    url('image/grid-foto.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+header h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:16px;
+}
+
+/* SECTION */
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+/* CARD */
+.card{
+    cursor:pointer;
+    background:#e9e9e9;
+    width:300px;
+    border-radius:20px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 15px 30px rgba(255,165,0,0.5);
+}
+
+.card img{
+    width:200px;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border-radius:20px;
+    padding:10px;
+}
+
+.card h3{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:800;
+    color:#1a1a1a;
+}
+
+.desc{
+    font-size:12px;
+    color:black;
+}
+
+.price{
+    font-size:24px;
+    font-weight:bold;
+    color:black;
+}
+
+/* BUTTON CARD */
+.card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    background:#ddd;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.card button:hover{
+    background:#ccc;
+}
+
+.card button:active{
+    transform:scale(0.95);
+}
+
+
+/* POPUP */
+.popup{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(5px);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.popup-card{
+    position:relative;
+    background:white;
+    width:320px;
+    padding:15px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+    animation:muncul 0.3s ease;
+}
+
+.popup-card img{
+    width:100%;
+    border-radius:15px;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    margin-bottom:10px;
+}
+
+.close{
+    position:absolute;
+    top:10px;
+    right:15px;
+    font-size:18px;
+    cursor:pointer;
+    color:black;
+}
+
+/* OPTION */
+.option{
+    text-align:left;
+    margin:10px 0;
+    color:black;
+}
+
+.option label{
+    display:block;
+    margin:3px 0;
+    cursor:pointer;
+}
+
+/* QTY */
+.qty{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    margin:10px 0;
+    color:black;
+}
+
+.qty button{
+    width:30px;
+    height:30px;
+    border:none;
+    background:orange;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* TEXTAREA */
+textarea{
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    margin:10px 0;
+    resize:none;
+}
+
+/* ORDER BUTTON */
+.order-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg, orange, gold);
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.order-btn:hover{
+    transform:scale(1.05);
+}
+
+.order-btn:active{
+    transform:scale(0.95);
+}
+
+/* ANIMATION */
+@keyframes muncul{
+    from{transform:scale(0.8); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+
+/* CART ICON */
+.cart-icon{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:orange;
+    padding:10px 15px;
+    border-radius:20px;
+    cursor:pointer;
+    z-index:9999;
+    font-weight:bold;
+}
+
+.cart-icon span{
+    background:red;
+    color:white;
+    padding:3px 8px;
+    border-radius:50%;
+    margin-left:5px;
+}
+
+/* FOOTER */
+footer{
+    background:black;
+    padding:20px;
+    text-align:center;
+    font-size:14px;
+}

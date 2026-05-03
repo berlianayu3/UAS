@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miedas Lawang</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="cart-icon" onclick="checkoutWA()">
+  🛒 <span id="cartCount">0</span>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Kontak</a>
+</nav>
+
+<!-- HEADER -->
+<header id="home">
+<div data-aos="fade-up">
+<img src="image/logo.png" alt="Logo Miedas Lawang" class="logo">
+<h1>Miedas Lawang</h1>
+<p>Aneka Mie & Nasi goreng, snack dengan berbagai level pedas</p>
+<p>Since 2017</p>
+</div>
+</header>
+
+<!-- MENU -->
+<section id="menu">
+<h2 data-aos="fade-up">Menu</h2>
+
+<div class="menu">
+
+<!-- ITEM -->
+<div class="card" data-aos="fade-up">
+<img src="image/miedas.jpg" alt="Miedas">
+<h3>Miedas</h3>
+<p class="desc">Mie dengan bumbu khas Malang</p>
+<h4 class="price">Rp 10.000</h4>
+<button onclick="bukaPopup('Miedas','image/miedas.jpg',10000)">Pesan</button>
+</div>
+
+<div class="card" data-aos="fade-up">
+<img src="image/miedas-goreng.jpg" alt="Miedas Goreng">
+<h3>Miedas Goreng</h3>
+<p class="desc">Mie goreng dengan rasa manis dan gurih</p>
+<h4 class="price">Rp 11.000</h4>
+<button onclick="bukaPopup('Miedas Goreng','image/miedas-goreng.jpg',11000)">Pesan</button>
+</div>
+
+<div class="card" data-aos="fade-up">
+<img src="image/miedas-goreng.jpg" alt="Miedas BBQ">
+<h3>Miedas BBQ</h3>
+<p class="desc">Mie goreng dengan tambahan saus bbq menciptkan rasa manis, gurih, asam</p>
+<h4 class="price">Rp 12.000</h4>
+<button onclick="bukaPopup('Miedas BBQ','image/miedas-goreng.jpg',12000)">Pesan</button>
+</div>
+
+<div class="card" data-aos="fade-up">
+<img src="image/miedas-kuah-kaldu.jpeg" alt="Miedas Kuah">
+<h3>Miedas Kuah</h3>
+<p class="desc">Mie dengan kuah kaldu ayam yang gurih</p>
+<h4 class="price">Rp 13.000</h4>
+<button onclick="bukaPopup('Miedas Kuah','image/miedas-kuah-kaldu.jpeg',13000)">Pesan</button>
+</div>
+
+<div class="card" data-aos="fade-up">
+<img src="image/nasi-goreng.jpg" alt="Nasi Goreng">
+<h3>Nasi Goreng</h3>
+<p class="desc">Nasi goreng dengan bumbu khas dan tambahan ayam suwir</p>
+<h4 class="price">Rp 12.000</h4>
+<button onclick="bukaPopup('Nasi Goreng','image/nasi-goreng.jpg',12000)">Pesan</button>
+</div>
+
+<div class="card" data-aos="fade-up">
+<img src="image/nasi-ayam-geprek.jpg" alt="Nasi Ayam Geprek">
+<h3>Nasi Ayam Geprek</h3>
+<p class="desc">Ayam geprek dengan sambal bawang yang pedas</p>
+<h4 class="price">Rp 11.000</h4>
+<button onclick="bukaPopup('Nasi Ayam Geprek','image/nasi-ayam-geprek.jpg',11000)">Pesan</button>
+</div>
+
+<div class="card" data-aos="fade-up">
+<img src="image/udang-keju.jpg" alt="Udang Keju">
+<h3>Udang Keju</h3>
+<p class="desc">Dimsum ayam udang dengan isian keju didalamnya</p>
+<h4 class="price">Rp 10.000</h4>
+<button onclick="bukaPopup('Udang Keju','image/udang-keju.jpg',10000)">Pesan</button>
+</div>
+
+<div class="card" data-aos="fade-up">
+<img src="image/siomay-kukus.jpeg" alt="Siomay">
+<h3>Siomay</h3>
+<p class="desc">Siomay kukus lembut disajikan dengan saus khas</p>
+<h4 class="price">Rp 5.000</h4>
+<button onclick="bukaPopup('Siomay','image/siomay-kukus.jpeg',5000)">Pesan</button>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <section id="contact">
+    <h2 data-aos="fade-up">Kontak</h2>
+    <p>WA: 6289601839235</p>
+    <p>IG: miedaslawang</p>
+<p>© 2026 Miedas Lawang</p>
+</section>
+</footer>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+<div class="popup-card">
+
+<span class="close" onclick="tutupPopup()">✖</span>
+
+<img id="popupImg">
+
+<h3 id="popupTitle"></h3>
+
+<!-- LEVEL -->
+<div class="option">
+<p>Level Pedas:</p>
+<label><input type="radio" name="level" value="Original"> Original</label><br>
+<label><input type="radio" name="level" value="Sedang"> Sedang</label><br>
+<label><input type="radio" name="level" value="Pedas"> Pedas</label>
+</div>
+
+<!-- JUMLAH -->
+<div class="qty">
+<button onclick="kurang()">-</button>
+<span id="jumlah">1</span>
+<button onclick="tambah()">+</button>
+</div>
+
+<!-- CATATAN -->
+<textarea id="catatan" placeholder="Catatan (opsional)..."></textarea>
+<button class="order-btn" onclick="tambahKeKeranjang()">Tambah ke Keranjang</button>
+</div>
+</div>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
